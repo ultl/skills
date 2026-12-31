@@ -16,20 +16,20 @@ What the user typed after the command decides what to do:
 - **`review`:** list earlier ideas briefly.
 - **`next`:** show which areas were covered and suggest three topics.
 
-Answer in the language the user is writing in. If they typed only the command, use the language of the conversation, or else of the history file. Keep the usual English name of each term, since that is what they will meet in documents and code.
+Answer in the language the user is writing in, including the labels. If they typed only the command, use the language of the conversation, or else of the history file. Keep the usual English name of each term, since that is what they will meet in documents and code.
 
 ## History
 
-The history is `~/daily-terms/history.md`. It stays outside this skill's folder because it is personal and the skills may be shared. Read it before every lesson, quiz, or review. If it doesn't exist, create it with this header:
+The history is `~/daily-terms/history.md`. It stays outside this skill's folder because it is personal and the skills may be shared. Read it before every lesson, quiz, or review. If it doesn't exist, create the folder and the file with this header:
 
 ```markdown
 # Daily terms
 
-| Date | Area | Term | In one sentence | Result |
-|---|---|---|---|---|
+| Date | Area | Topic | Term | In one sentence | Result |
+|---|---|---|---|---|---|
 ```
 
-Add one row per idea right after a lesson, with `new` as the result. After the user answers a question about an idea, change its result to `right` or `wrong` with the date, such as `wrong 2027-01-05`. Change only the rows concerned, and never rewrite or remove the rest.
+Add one row per idea just before you send a lesson, with `new` as the result. After the user answers a question about an idea, change its result to `right` or `wrong` with the date, such as `wrong 2027-01-05`. If a question covers two ideas, mark each one by the part of the answer about it. Ideas that were not asked about stay `new`. Change only the rows concerned, and never rewrite or remove the rest.
 
 ## Lesson
 
@@ -49,8 +49,8 @@ Don't repeat an idea already in the history. If the user asks for a topic that w
 ## <topic>
 
 **1. <Term>**: <what it means, one or two plain sentences>
-*Example:* <a concrete case with real values, from the user's own work when it fits>
-*Source:* <who it comes from, with a link>
+*Example:* <one or two sentences: a concrete case with real values, from the user's own work when it fits>
+*Source:* <one link, and who it comes from if known>
 
 ...
 
@@ -65,10 +65,10 @@ Don't repeat an idea already in the history. If the user asks for a topic that w
 ````
 
 - Explain every technical term the first time, or avoid it.
-- Name who came up with an idea, not only who made it popular. Link only to pages you opened just now and that support what you say. If you couldn't open one, write "not checked" instead of a link.
+- When an idea has a known originator, name them, not only who made it popular. Many engineering ideas have none, so just link a good explanation. Link only to pages you opened just now and that support what you say. If you couldn't open one, write "not checked" instead of a link.
 - Say when an idea is a rule of thumb or disputed rather than well tested. Never invent a quote, a number, or a source.
 
-Then stop and wait for the answers. Don't give them away in the same message.
+End by saying in a few words that the lesson was saved and that short answers are fine. Then stop and wait, without an answer key.
 
 **After the user answers,** say plainly for each one whether it is right, partly right, or wrong, and explain the wrong ones in a sentence or two. Count partly right as `wrong`, so the idea comes back sooner. Then update the history.
 
