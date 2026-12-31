@@ -14,6 +14,7 @@ Personal skills for [Claude Code](https://claude.com/claude-code). Each folder i
 | `/plan-progress [step]` | You want to see how far the code has come against the plan |
 | `/where-are-we [topic]` | The conversation was compacted, or you returned to an old session |
 | `/check-me [file or topic]` | You want to test whether you understand the code the agent wrote |
+| `/daily-terms [topic, quiz, review, or next]` | You want a five-minute lesson, or a quiz on earlier ones. Progress is saved in `~/daily-terms/history.md` |
 
 **Claude loads these by itself when it writes code:**
 
